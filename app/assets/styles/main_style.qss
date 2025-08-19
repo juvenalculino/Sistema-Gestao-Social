@@ -1,0 +1,84 @@
+/* -------------------------------------------------------------------------- */
+/* Arquivo de Estilo Global (QSS) do SGS - Versão Estática                    */
+/* -------------------------------------------------------------------------- */
+
+/* --- Estilos Gerais --- */
+QGroupBox {
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 5px 0 5px;
+}
+
+/* --- Campos de Formulário --- */
+QLineEdit, QComboBox, QDateEdit, QTextEdit, QDoubleSpinBox, QListWidget, QTableWidget {
+    padding: 8px;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+}
+
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QTextEdit:focus, QDoubleSpinBox:focus {
+    border: 1px solid #3B82F6;
+}
+
+/* --- Títulos e Cabeçalhos --- */
+QHeaderView::section {
+    background-color: #F9FAFB;
+    padding: 8px;
+    border: none;
+    border-bottom: 1px solid #D1D5DB;
+    font-weight: 600;
+}
+
+/* --------------------------- Estilos de Botões -------------------------- */
+
+QPushButton {
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    border: 1px solid #D1D5DB;
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+QPushButton:hover {
+    background-color: #E5E7EB;
+}
+
+QPushButton:pressed {
+    background-color: #D1D5DB;
+}
+
+QPushButton#PrimaryButton, QPushButton#SuccessButton, QPushButton#DangerButton {
+    text-align: left;
+    padding-left: 10px;
+    color: #FFFFFF;
+    border: none;
+}
+
+QPushButton#PrimaryButton {
+    background-color: #3B82F6;
+}
+QPushButton#PrimaryButton:hover {
+    background-color: #1D4ED8;
+}
+
+QPushButton#SuccessButton {
+    background-color: #22C55E;
+}
+QPushButton#SuccessButton:hover {
+    background-color: #16A34A;
+}
+
+QPushButton#DangerButton {
+    background-color: #EF4444;
+}
+QPushButton#DangerButton:hover {
+    background-color: #DC2626;
+}
